@@ -4,10 +4,9 @@ int main()
 {
     int arrayInt[100];
     int choice, n, i, j, currentIndex = 0;
-    int temp, min, max;
+    int temp;
     float sum = 0, average;
     int flag = 0;
-    int sub_choice;
     int value, found = 0;
     int index;
     int valueInsert;
@@ -186,3 +185,4 @@ int main()
 
 	}while (1);
 }
+
